@@ -1,0 +1,3 @@
+CSS variables are declared using a double-hyphen prefix (--) followed by a chosen name and a value. They can be defined within any CSS selector, but it is common practice to define global variables within the :root pseudo-selector, which represents the root element of the HTML document.
+
+To create a variable with global scope, declare it inside the :root selector.

@@ -1,0 +1,11 @@
+Normally the property of the box is static and the layering will be automatically one by one how it is coming. like stack
+
+position: relative; this will work by changing the static property of box and then we cam use top bottom left right property
+
+position: absolute; property in CSS is used to position an element at a specific location within its nearest positioned ancestor. 
+
+position: fixed in CSS is a positioning value that fixes an element to the viewport, meaning it remains in the same position on the screen even when the page is scrolled.
+
+position: sticky is a CSS positioning value that creates a hybrid behavior between position: relative and position: fixed., it will "stick" to that position in the viewport, similar to a fixed element. However, unlike position: fixed, the sticky element will only remain fixed within the bounds of its parent container.
+
+The CSS z-index property controls the stacking order of overlapping HTML elements along the z-axis (the imaginary axis perpendicular to the screen). This determines which element appears "on top" or "in front" of others when they occupy the same space.(this will also work by using position relative)

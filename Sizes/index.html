@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        html{
+            font-size: 12px; /*base font size for the whole document */;
+        }
+        .box{
+            box-sizing:border-box;
+            border: 2px solid black;
+            /* width: 233px; */
+            width: 80vw;
+            height: 20vh;
+            margin:auto;
+            background-color: aquamarine;
+        }
+        .container{
+            box-sizing:border-box;
+            border: 2px solid black;
+            /* width: 233px; */
+            width: 80vw;
+             /* height: 80vh; 80% of height of view port */
+            min-height: 80vh; /*this will be the minimum height of the container but adjust according to the content inside it */
+            margin: 23px auto; /*23 is for top and bottom and auto is for left and right seperated by space */
+            font-size: 16px; /*2 times the size of parent element */
+            background-color: aquamarine;
+        }
+        .container > div{
+            /* font-size: 5em; inherit size of the font size in pixel as 1.5times of 16px */
+            font-size: 2rem; /*2 times the size of root element */
+            border: 2px solid red;
+            width: 50%; /*50% of parent element */
+        }
+        .container > div > div{
+            border: 2px solid blue;
+            width: 50%;
+        }            
+        .mycont{
+            border: 2px solid black;
+            box-sizing: border-box;
+            margin: 23px auto;
+            color: rgb(11, 11, 11);
+            font-size: 22px;
+            width: 80vw; /*100% of the minimum value of height and width of viewport */
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        This ia a box
+    </div>
+    <div class="container">
+        <div>
+        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Eum facere, sapiente excepturi incidunt, ex officia unde vel deleniti quod quam, illo praesentium dolorem laudantium aliquid! Cupiditate nihil et corrupti eligendi quam dicta commodi tempore quia aperiam vero molestias, ab optio, nulla dignissimos saepe non inventore accusantium voluptate. Deserunt incidunt officiis ipsum quo, consectetur magnam magni inventore.
+        <div>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Eaque culpa est temporibus voluptas.
+        </div>
+        </div>
+
+    </div>
+    <div class="mycont">
+        I am another container
+
+    </div>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>More selectors</title>
+    <style>
+        /* .box:first-child{
+            background-color: lightblue; /* first child of its parent */
+        /* }
+        .box:first-line{
+            background-color: lightgreen;
+        } */
+         /* .boxes *{
+           color: chocolate; 
+           border:2px solid black; 
+         }
+         [data-color="primary"]{
+            padding: 45px;
+         }
+            .box:nth-child(even){
+            background-color: lightgrey;
+            } */
+             /* .box:nth-last-child(1){ last child of its parent or the first child from the last */
+                /* background-color: lightcoral; */
+             /* } */
+             .boxes:before{/*Same for after cam be used both at a time*/ /*pseudo element*/
+                content: "Hey i am before";
+             }
+             ::selection{
+                background-color:black;
+                color:aqua;
+             }
+             .box::first-letter{
+                color: purple;
+                font-size: 34px;
+             }
+
+             input::placeholder{
+                color: blue;
+             }
+
+    </style>
+</head>
+<body>
+    <div class="boxes">
+        <div data-color="primary"class="box">Hey i am box1 </div>
+        <div class="box">Hey i am box2</div>
+        <div class="box">Hey i am box3</div>
+        <input type="text" placeholder="Type ur name here">
+    </div>
+</body>
+</html>

@@ -1,0 +1,7 @@
+Cascade algorithm
+1.Position and order of appearance (if same type of selector so the last one will be chosen)
+2.specifity(calculation is done )
+Inline style(1000) >Id selector(100) >Class or Attribute selector(10) >Element Selector(1) >Universal Selector(0)
+3.origin
+4.importance (important keyword before something)(10000)
+try using simple one avoide inline selector and importance it will make your work look more congusted

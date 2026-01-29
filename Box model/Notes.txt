@@ -1,0 +1,9 @@
+In css everything is a box whatever we are making in html.
+CSS box model
+we can give more than one class by giving space
+padding inside element
+margin is outside the element which means background is retained
+Total Width = Width + Left Padding + Right Padding + Left Border + Right Border + Left Margin + Right Margin
+Total Height = Height + Top Padding + Bottom Padding + Top Border + Bottom Border + Top Margin + Bottom Margin
+box-sizing:border-box will apply the height  of the element with the border and padding(content+border+padding)
+margin collapse=if the margin of two element is collapsing/coincinding then the margin applied will be the maximum(of two) and only one margin will be applied

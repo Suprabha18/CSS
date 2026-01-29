@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container {
+            width: 80vw;
+            height: 100vh;
+            border: 2px solid black;
+            display: grid;
+            /* grid-template-columns: [phla]120px[doosra]100px[t];we can give name as well to both rows and columns */
+            /* grid-template-rows: 100px 100px 100px;one thing can be set either rows or columns other will be automatically set */
+            /* grid-template-columns: 1fr 1fr 1fr;3 equal columns   */
+            /* fr="fraction of available space"*/
+            /* grid-template-columns: repeat(4,minmax(100px,1fr));4 columns each taking minimum 100px and maximum available space equally */
+            grid-template-columns: repeat(4,80px);
+            grid-template-rows: repeat(2,80px);             
+            gap:10px;/*gap between rows and columns (we can even set row-gap and column-gap separately) */
+            justify-items: center;/*aligns items horizontally in their grid area*/
+            align-items: center;/*aligns items vertically in their grid area*/
+            /* place-content: center;aligns the whole grid in the container both vertically and horizontally (justify and align both together)*/
+        }
+        .item {
+            border: 2px solid red;
+            height: 55px;
+            width: 55px;
+        }
+        .item-4 {
+            /* grid-row: 1/2;
+            grid-column:  phla/t;Moves the 4th item to the first column */
+            }   
+        .item-1{
+            /* grid-row: 1/2;Moves the 1st item to the first row using named lines  */
+            /* grid-column:  1/2; */
+        }
+             </style>
+</head>
+<body>
+    <div class="container">
+        <div class="item item-1">1</div>
+        <div class="item">2</div>
+        <div class="item">3</div>
+        <div class="item item-4">4</div>
+        <div class="item">5</div>
+    </div>
+</body>
+</html>

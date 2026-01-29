@@ -1,0 +1,24 @@
+### What do 0%, 25%, 50%, 100% mean?
+
+They represent how far the animation has progressed in time.
+
+0% → start of the animation
+
+25% → 25% of total animation time passed
+
+50% → halfway point
+
+100% → end of the animation
+
+⏱️ These percentages are not position — they are time progress.
+
+### Value	Effect        * there can be only two values x (horizontal) , y(vertical)
+    +X	    Moves right
+    -X	    Moves left
+    +Y	    Moves down
+    -Y	    Moves up
+### Golden rule (memorize this)
+
+🔹 If X decreases → element moves left
+🔹 If X increases → element moves right
+### rotate should be added in each line of the translation and if it is kept empty then alsoo add deg to it as 0 or else it will not work

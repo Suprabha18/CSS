@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Css display properties</title>
+    <style>
+        * {
+          margin: 0;
+          padding: 0;
+        }
+      .box {
+        border: 2px solid blue;
+         display: inline; /*changing to inline makes it not take full width */
+         display: inline-block; /*inline-block allows to set width and height as well as margin */
+         padding: 40px;
+         margin: 20px ;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box">I am a box</div>
+    <div class="box">also a box</div>
+    <span>I am a good</span>
+    <span>boy</span>
+  </body>
+</html>

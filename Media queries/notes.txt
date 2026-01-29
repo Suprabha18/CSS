@@ -1,0 +1,9 @@
+CSS media queries are a feature in CSS that allow for the application of styles based on various characteristics of the device or user agent, enabling responsive web design. 
+
+The basic syntax for a media query involves the @media at-rule, followed by a media type and optional media features:
+
+media-type: Specifies the type of device the styles are intended for. Common types include:
+all: Matches all devices.
+screen: Matches devices with a screen (e.g., desktops, tablets, smartphones).
+print: Matches documents in print preview or when printed.
+speech: Matches devices that audibly read content (e.g., screen readers).

@@ -1,0 +1,12 @@
+The float property specifies whether an element should float to the left or right side of its container, allowing other content to wrap around it. When an element is floated, it is removed from the normal document flow. 
+float: left;: Floats the element to the left side of its container. Subsequent content will wrap around its right side.
+float: right;: Floats the element to the right side of its container. Subsequent content will wrap around its left side.
+float: none; (default): The element does not float and remains in the normal document flow.
+
+The clear property is used to control how an element interacts with floated elements. It prevents an element from being positioned next to a floated element on a specified side.
+clear: left;: The element will be moved down below any left-floated elements.
+clear: right;: The element will be moved down below any right-floated elements.
+clear: both;: The element will be moved down below both left- and right-floated elements. This is commonly used to ensure that an element starts on a new line after any preceding floated content.
+clear: none; (default): The element is not moved down to clear past floats. 
+
+DONT USEEEEEEEEE !!!!!!!!

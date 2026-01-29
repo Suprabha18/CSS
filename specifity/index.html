@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1{
+            color: aqua;
+        }
+        .yellow{
+            color: yellow;
+        }
+        .cred{
+            color: red;
+        }
+        .purple{
+            color: purple;
+        }
+        /* Attribute selector */
+        [data-x=a]{
+            color: green;
+        }
+        /* Specificity calculation (1+10+10+10+10=41) a(elem selc=1) class(10) href(att selc) hover(pseudoclass=10)*/
+        a.harryclass.rohan-class[href]:hover {
+            color: orange;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <h1 class="yellow cred purple" data-x="a"> Css specifity</h1>
+    </div>
+</body>
+</html>

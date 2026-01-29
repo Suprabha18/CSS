@@ -1,0 +1,16 @@
+Filters in css is same as the normal filter which we apply on the image .
+filter=blurr(some values inside of it)
+filter: blur(5px);
+filter: brightness(0.4); => making it appear more or less bright
+filter: contrast(200%); => Adjusts the contrast of the input image. A value of 0% makes the image grey, 100% has no effect, and values over 100% create a contrast.
+filter: drop-shadow(16px 16px 20px blue); =>   (adds a shadow effect from all sides by indicating the size of the shadow and the color of the shadow , the three values indicate the horizontal offset, vertical offset, and blur radius of the shadow )
+
+filter: grayscale(50%); =>   (converts the image to black and white)
+filter: hue-rotate(90deg);
+filter: invert(1); => (invert state that the color is converted to its opposite color)
+filter: opacity(25%);
+filter: saturate(30%);
+filter: sepia(60%); => ( gives a warm, brownish tone to the image)
+
+### You may combine any number of functions to manipulate the rendering. The filters are applied in the order declared 
+filter: contrast(175%) brightness(103%);

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Excercise 8</title>
+    <style>
+        .container {
+            width: 30vw;
+            height: 50vh;
+            border: 2px solid black;
+            background-color: blue;
+            position: relative;
+        }
+        .box {
+            width: 70px;
+            height: 70px;
+            background-color: red;
+            border-radius: 50px;
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            animation: moveBox 5s ease-in infinite;
+        }
+        @keyframes moveBox {
+            0% {
+                transform: translate(0, 0) rotate(0deg);
+            }
+            25% {
+                transform: translate(100px,-120px) rotate(0deg);
+            }
+            50% {
+                transform: translate(160px,0) rotate(0deg);
+            }
+            65% {
+                transform: translate(180px, -80px) rotate(0deg);
+            }
+            80% {
+                transform: translate(250px, 0)rotate(0deg);
+            }
+            100% {
+                transform: translate(300px,0) rotate(90deg);
+        }
+    }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box"></div>
+    </div>
+</body>
+</html>

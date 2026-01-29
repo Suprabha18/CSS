@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS float and clear</title>
+</head>
+<style>
+    .cards{
+        border: 2px solid black;
+        display: flow-root; /* Ensures that the container expands to contain its floated children.*/
+    }
+    img{
+        float: right; /* Floats the image to the left side of its container.*/
+    }
+    .card{
+        border: 2px solid red;
+    }
+    .card:nth-child(3){
+        clear: right;
+    }
+</style>
+<body>
+    <div class="cards">
+        <img src="https://m.media-amazon.com/images/I/41QZSg8drOL._UF1000,1000_QL80_.jpg" alt="" width="230px">
+        <div class="card">
+            <p>
+                Lorem ipsum dolor sit amet consectetur, adipisicing elit. Eligendi molestiae velit perferendis autem quas magnam dolor reiciendis nemo delectus minus aliquid architecto in voluptates at pariatur harum a porro, mollitia iure aspernatur! Perferendis, omnis.
+            </p>
+        </div>
+        <div class="card">Lorem ipsum dolor sit amet consectetur adipisicing elit. A pariatur quos sint voluptates. Ipsum, aliquam libero, a quisquam dignissimos veniam praesentium iure perspiciatis consequatur similique, quas animi blanditiis assumenda architecto exercitationem optio. Exercitationem vel doloribus expedita ducimus non eius laborum dicta laudantium excepturi assumenda! Rerum temporibus labore voluptatem vitae aperiam laboriosam quasi dolor dicta deserunt nam, dolorum nobis adipisci esse sed iste quod error minus enim quis maxime! Quasi rem qui ipsa quisquam dolorem nisi recusandae aspernatur sit ex quidem, tempora porro minima, quod fuga modi natus expedita? Aliquam commodi natus quae eos cumque iste eum alias quaerat iure. Repudiandae, dolorem, autem doloribus nisi amet repellendus consequuntur nesciunt corporis minima quae laudantium optio eveniet neque voluptatibus incidunt eligendi? A impedit, amet explicabo optio omnis id hic quibusdam eveniet molestias voluptatibus sapiente perspiciatis laboriosam, dolor provident voluptates incidunt! Incidunt odio iure necessitatibus, mollitia sint natus praesentium possimus voluptas autem. Dicta voluptates architecto minus in nulla sit accusantium placeat? Deserunt illo inventore pariatur ab sint provident expedita, amet odit quia veniam temporibus nesciunt placeat quo, nobis mollitia accusamus eos porro ipsum culpa cupiditate error vel. Ratione dolor, odio vel repellat iure ducimus quos dolore nobis consequuntur cum sunt? Beatae blanditiis corrupti impedit vel ea soluta consectetur ducimus optio iste laborum laudantium quidem ratione, eum quisquam natus mollitia dolores quae quo sed obcaecati sapiente perferendis hic placeat! Impedit, cumque error? Quam nam distinctio, similique exercitationem sint ad harum culpa enim suscipit itaque adipisci saepe nostrum, at qui neque necessitatibus perspiciatis laboriosam rem quo nisi explicabo consequuntur dolore omnis iusto! Illo architecto vel voluptate pariatur ullam tenetur repellendus sit officiis veritatis vitae fuga illum non obcaecati accusamus provident voluptates sunt distinctio, est quisquam amet omnis eos inventore impedit nesciunt? Doloribus exercitationem culpa voluptatum animi commodi, corporis ex quos fugiat ea odit nisi magnam temporibus et, tenetur, cumque doloremque facilis blanditiis adipisci provident deserunt! Voluptate quae vero ipsum aperiam quod eum modi quidem, amet magnam dignissimos possimus consectetur commodi perspiciatis nisi, architecto eveniet nobis! Voluptatem ipsa, accusantium veritatis natus repellendus facere nulla ipsum excepturi, recusandae vitae maxime eum eos.</div>
+        <div class="card">Card3</div>
+    </div>
+</body>
+</html>

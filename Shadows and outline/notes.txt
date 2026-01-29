@@ -1,0 +1,10 @@
+Box shadow :h-offset v-offset blur spread color inset;
+h-offset and v-offset:Determine the shadows horizontal and vertical
+blur:The larger the value the blurrier the shadow
+spread: Expands or shrinks the shadow site.
+color
+inset:makes the shadow inner
+text-shadow is also there 
+Border will increase inward and outline is similar as border but will increase in outward direction.
+Outline doesn't take space , outline offset distance between element and the outline 
+border radius can be made curvy

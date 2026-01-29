@@ -1,0 +1,4 @@
+List styling
+in the formation of list there is one marker and one list item 
+done by keyword as list-style
+shortcut for emoji is windows+;(semicolon)

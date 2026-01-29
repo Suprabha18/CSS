@@ -1,0 +1,5 @@
+Display property
+An inline element does not start on a new line. An inline element only takes up as much width as necessary.(span)
+
+"block-level" refers to elements that start on a new line, take up the full width available to them, and create a rectangular "block" of content on a webpage.
+

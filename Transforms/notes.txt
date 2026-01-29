@@ -1,0 +1,6 @@
+CSS transforms allow for the visual manipulation of elements on a webpage without altering their actual position in the document flow. This is achieved by modifying the element's coordinate space, enabling various effects in 2D or 3D space.
+
+translate() / translateX() / translateY() / translateZ() / translate3d(): Moves an element along the X, Y, or Z axis.
+rotate() / rotateX() / rotateY() / rotateZ(): Rotates an element around a specified axis (X, Y, or Z).
+scale() / scaleX() / scaleY() / scaleZ() / scale3d(): Resizes an element along the X, Y, or Z axis.
+skew() / skewX() / skewY(): Distorts an element by skewing it along the X or Y axis. 

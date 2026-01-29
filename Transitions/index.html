@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Css transitions</title>
+    <style>
+        .container{
+            background-color: rgb(101, 204, 233);
+            width: 50vw;
+            height: 40vh;
+        }
+        .box{
+            background-color: royalblue;
+            width: 5vw;
+            height: 4vh;
+            /* transition-property: transform;what property will be animated */
+            /* transition-duration: 3s;duration of the animation */
+            /* transition-timing-function: ease-in-out ;speed curve of the animation */
+            /* transition-delay: 1s;delay before the animation starts */
+            transition: all 3s ease-in-out 1s; /* shorthand for all the above */
+        }
+        .translate{
+            transform: translateX(10vw) translateY(10vh);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box translate">
+
+        </div>
+    </div>
+</body>
+</html>

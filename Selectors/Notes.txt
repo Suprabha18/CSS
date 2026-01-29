@@ -1,0 +1,16 @@
+Type of selector
+1.normal with name
+2.class selector
+3.ID selector
+4.Parent child selector
+5.Descended selector
+6.Universal selector (*){For margin ,padding}
+7.Pseudo selector (for anchor tag,parent first child)
+To select specific lines in html for applying css we need to form a class as example
+class="red"
+and in style box we will type .red(class name) for class with the { style code } bracket to select the area for css
+for ID selector we will type #ID name following with {}.
+for child selector we need to specify the child means the thing inside a div or any parent code and then we will type parent(div)> child(p) followed by {}[Direct child].
+In Descended selector the words are selected which are present irrespective of the box in which it is (Not directly related) 
+Some PseudoSelector are a:visited ,a:link(unvisited),a:active,a:hover
+

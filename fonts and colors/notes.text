@@ -1,0 +1,27 @@
+*font-family=different types of fonts
+*font-size=size of font
+*font-style-like itallic
+*font-weight-bolder
+*text-decoration=underline,overline
+*text-decoration-color,text-decoration-style,text-decoration-thickness
+*text-overflow=overflow of the words will come as a box
+ellipses a border will appear(words will appear outside the box)
+clip =will clip down the words outside the border
+*overflow-hidden=will hide the word outside the box by giving dotted lines
+*word-break:break all =will break the word
+*text-align=centre
+*line-height=spaces between line
+*letter-spacing=spaces between letters
+*text-transform=capital ,small alphabets
+
+
+
+We have color keywords 
+as color name
+hex keyword (# color code)
+RGB code(value from 0 to 255)
+RGBA same as rgb just one more aplha(A) which indicates the opacity of the color
+HSL(Hue saturation lightness)h=color s=intensity of color(in percent) l=how light or dark the color will be(in percent)
+HSLA is also there
+
+For background color we can use same color keywords 

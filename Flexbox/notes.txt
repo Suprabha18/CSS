@@ -1,0 +1,30 @@
+CSS Flexbox, or the Flexible Box Layout module, is a one-dimensional CSS layout model designed for arranging items in a single row or column.
+Normally the content arranged left to right.
+
+justify-content offers various options for distributing available space when items do not fill the entire main axis:
+flex-start: Aligns items at the beginning of the main axis. 
+flex-end: Aligns items at the end of the main axis.
+center: Centers items along the main axis.
+space-between: Distributes space evenly between items, with the first item at the start and the last item at the end.
+space-around: Distributes space around items, placing equal space on both sides of each item. This results in double the space between adjacent items compared to the space between an item and the container edge.
+space-evenly: Distributes space evenly between items and also between the items and the container edges.
+
+ align-items property is used in Flexbox and Grid layouts to control the alignment of items along the cross-axis.
+
+ The align-content property is used in flexbox containers to align multiple lines of flex items along the cross-axis.
+
+ The CSS property flex-wrap: wrap-reverse; is used within a flex container to control how flex items wrap to new lines when there isn't enough space in a single line, and to reverse the order of these wrapped lines.
+
+ In CSS, flex-flow is a shorthand property for flex-direction and flex-wrap, defining the main and cross axes of a flex container. It specifies how items are laid out and if they should wrap to a new line.
+
+The gap property in CSS, originally introduced for Grid layouts, has been extended to work with Flexbox. It provides a straightforward way to create spacing between flex items and flex lines within a flex container.
+
+There are different property for container and item.
+
+item property
+
+Assigning a positive integer value to the order property of a flex item will position it after items with a lower or default (0) order value. A higher positive order value means the item will appear later in the visual display.
+
+The flex-grow CSS property defines the ability for a flex item to grow if there is available space within the flex container.
+
+The flex-shrink CSS property specifies the flex shrink factor, which determines how much a flex item will shrink relative to the other flex items within a flex container when there is not enough space. 

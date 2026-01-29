@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Css multicolor</title>
+  </head>
+  <style>
+    /* :root {
+      --primary-color: rgb(139, 131, 231);
+      --text-color:white;
+      --sec-color: pink;
+    } */
+    :root {
+      --primary-color: rgb(5, 222, 81);
+      --text-color:white;
+      --sec-color: rgb(99, 244, 160);
+    }
+    body{
+        background:var(--sec-color);
+    }
+    * {
+      margin: 0;
+      padding: 0;
+      font-family: "Poppins", sans-serif;
+    }
+    nav {
+      background-color: var(--primary-color);
+      padding: 12px 0;
+    }
+    ul li {
+      list-style: none;
+      padding: 34px;
+      display: inline;
+      font-weight: bolder;
+      color:var(--text-color);
+    }
+    ul li a {
+      text-decoration: none;
+    }
+  </style>
+  <body>
+    <header>
+      <nav>
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/">About</a></li>
+          <li><a href="/">Services</a></li>
+          <li><a href="/">Contact us</a></li>
+        </ul>
+      </nav>
+    </header>
+  </body>
+</html>

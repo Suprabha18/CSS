@@ -1,0 +1,46 @@
+Sometimes its not possible to add the exact image ratio to the box ratio so the OBJECT FIT RATIO is there
+# object-fit controls how an image or video fits inside its container (like <img> or <video>).
+#object-fit: fill;
+  Image stretches to fill container
+  Aspect ratio ❌ NOT preserved
+  Can look distorted
+#object-fit: contain;
+  Entire image is visible
+  Aspect ratio ✅ preserved
+  May leave empty space (letterboxing)
+#object-fit: cover;
+  Fills container completely
+  Aspect ratio ✅ preserved
+  Parts of image may be cropped
+#object-fit: scale-down;
+  Uses none OR contain
+  Chooses smaller result
+#object-position: top right or can be anything from top,right,down,up in combination of two or one 
+#object-position can be used by intialising px value or even % value.
+
+#for background image background-position is there.
+background-position Defines where the image is placed.
+background-position: center;
+background-position: top right;
+background-position: 50% 50%;
+
+#in background image if the image is less then the size of the container then the image repeats itself in either x or y direction.TO stop the repeat we use background-repeat=no repeat , if we want to repeat in x then repeat-x similarly in y.
+
+###background-clip controls how far the background (color or image) extends inside an element.
+It defines where the background is painted.
+###background-clip is needed
+To stop background from going under borders
+To create clean UI cards
+For text-fill effects
+To control background boundaries
+
+#background-clip: border-box;
+   Background extends behind the border
+   Includes: content + padding + border
+#background-clip: padding-box;
+   Background stops at inner edge of border
+   Does NOT cover border area
+   Includes: content + padding
+#background-clip: content-box;
+   Background only in content area
+   Padding & border are transparent

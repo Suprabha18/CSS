@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transform</title>
+    <style>
+        .box {
+            height: 50px;
+            width: 50px;
+            background-color: beige;
+            border: 2px solid black;
+            /* transform: rotate(40deg); Rotates the box by 40 degrees */
+            /* transform: rotate(0.5turn); Rotates the box by 0.5 turns (180 degrees) */
+            /* transform: rotateX(40deg); Rotates the box 40 degrees around the X-axis */
+            /* transform: scale(1.6); Scales the box to 1.6 times its original size */
+            /* transform: skewX(20deg);Skews the box 20 degrees along the X-axis It does not work for Z */
+            transform: translateX(20px); /* Moves the box 20 pixels to the right along the X-axis */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .container {
+            width: 100vw;
+            height: 80vh;
+            border: 2px solid purple;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box"> box
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,17 @@
+px stands for "pixels" and is an absolute unit of length. It is defined as 1/96th of an inch
+
+vw stands for viewport width. It is a relative unit of measurement that represents a percentage of the width of the user's viewport (the visible area of the browser window).1vw is equal to 1% of the viewport's width. For instance, if the viewport is 1000 pixels wide, 1vw would be 10 pixels.
+
+vh stands for viewport height. It is a relative unit of measurement that represents a percentage of the viewport's height.10vh would be 100 pixels (10% of 1000px).
+
+em unit in CSS is a relative unit of measurement that scales based on the font size of its parent element. This means that the computed value of an em unit depends on the inherited font size from the nearest parent element that has a defined font-size
+
+rem stands for "root em" and is a relative unit of length. It represents the calculated font-size of the root element of the document, which is typically the <html> element.
+
+vmin is a viewport-percentage length unit that stands for "viewport minimum." It represents 1% of the smaller dimension of the viewport (either the width or the height). (height in laptop ,width in phone)
+
+vmax is a CSS length unit that stands for "viewport maximum." It represents 1% of the larger dimension of the viewport, meaning either the viewport's width or its height, whichever is currently greater.
+
+To see the notes of css unit values go to css mdn reference website
+
+percentage width means the parent width percenatge is taken(as 50% is said then 50% of parent para is meant)

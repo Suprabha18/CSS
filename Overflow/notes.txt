@@ -1,0 +1,6 @@
+Overflow property
+scroll will show the scrolling bar
+auto will automatically apply the scroll bar if it is overflowed
+overflow:clip
+overflow x and overflow y can also be altered (can be written in one line overflow hidden(x axis) overflow auto(y axis))
+white-space: nowrap means lines will only stay in one horizontal line and no new line is formed

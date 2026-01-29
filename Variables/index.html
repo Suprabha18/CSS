@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Css variables</title>
+    <style>
+        :root{
+            --color: blue;
+            --seccolor: lightblue;
+        }
+
+
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        .nav{
+            background-color: var(--color);
+        }
+        ul{
+            display: flex;
+            
+        }
+        ul li{
+            list-style: none;
+            padding: 34px;
+        }
+        ul li:first-child{
+            --color:orange;
+            background-color: var(--color);
+        }
+            
+        .container1{
+            background-color: var(--seccolor);
+        }
+
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <ul>
+            <li>Home</li>
+            <li>About</li>
+            <li>Contacts</li>
+        </ul>
+    </div>
+    <div class="container1">
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Laboriosam soluta quibusdam rem eveniet corrupti ratione earum suscipit maxime, esse fugit, recusandae repellat asperiores porro alias id deleniti facere dolore quidem enim quae molestias, praesentium aut aliquam. Ratione architecto fugiat iure, natus cupiditate doloremque suscipit quos?
+    </div>
+    <div class="container">
+        <h1>Welcome!</h1>
+        <button id="theme-button">Toggle Theme</button>
+    </div>
+</body>
+</html>
